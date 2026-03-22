@@ -350,7 +350,7 @@ a { color: inherit; text-decoration: none; }
 /* ── SERVICES GRID ── */
 .services-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 1.5rem;
 }
 
@@ -689,6 +689,10 @@ a { color: inherit; text-decoration: none; }
   .hero { min-height: 70vh; padding: var(--space-lg) var(--space-sm); }
   .hero__trust { gap: 1.25rem; }
 
+  .services-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 480px) {
   .services-grid { grid-template-columns: 1fr; }
 
   .about-grid { grid-template-columns: 1fr; }

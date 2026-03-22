@@ -49,7 +49,7 @@
 
 ---
 
-## SERVICES (4 cards)
+## SERVICES (6 cards — 2 rows of 3)
 
 ### Service 1:
 - Title:
@@ -64,6 +64,14 @@
 - Description (2-3 sentences):
 
 ### Service 4:
+- Title:
+- Description (2-3 sentences):
+
+### Service 5:
+- Title:
+- Description (2-3 sentences):
+
+### Service 6:
 - Title:
 - Description (2-3 sentences):
 

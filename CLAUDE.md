@@ -79,7 +79,7 @@ Before committing, verify ALL of the following. Fix any failures before pushing.
 - [ ] Logo file exists in `/assets/` (don't push with broken img src)
 - [ ] Headline contains no lorem ipsum or template placeholder text
 - [ ] CTA button label matches brief exactly
-- [ ] All 4 service cards are filled with content from brief
+- [ ] All 6 service cards are filled with content from brief
 - [ ] All 3 process steps are filled
 - [ ] All 3 testimonials are filled
 - [ ] All 4 FAQ questions and answers are filled
