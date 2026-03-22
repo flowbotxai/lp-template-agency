@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- EDIT: PAGE_TITLE — Tab title. Format: "Agency Name | Tagline" -->
+  <title>Agency Name | We Build Growth Systems</title>
+
+  <!-- EDIT: META_DESC — 150 chars max. Used for SEO and link previews. -->
+  <meta name="description" content="Full-service agency helping businesses grow with strategy, automation, and design.">
+
+  <!-- EDIT: OG_IMAGE — Absolute URL to a 1200x630 image for social sharing (optional) -->
+  <meta property="og:image" content="">
+  <meta property="og:title" content="">
+  <meta property="og:description" content="">
+
+  <!-- EDIT: GOOGLE_FONTS — Update this link if font pair changes (see CLAUDE.md font table) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- EDIT: FAVICON — Replace href with client favicon path or URL (optional) -->
+  <link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+
+  <!-- ══════════════════════════════════════════
+       NAV
+       ══════════════════════════════════════════ -->
+  <nav class="nav" id="home">
+
+    <!-- EDIT: LOGO
+         Option A (image): Use <img> tag — set src to assets/logo.svg or logo.png
+         Option B (text):  Use the .nav__logo-text span instead
+         Delete the option you are NOT using. -->
+    <a href="#" class="nav__logo">
+      <img src="assets/logo.svg" alt="Brand Logo">
+      <!-- <span class="nav__logo-text">Agency Name</span> -->
+    </a>
+
+    <!-- EDIT: NAV_LINKS — Update link text and href anchors to match your section IDs -->
+    <ul class="nav__links">
+      <li><a href="#home" class="nav__link nav__link--active">Home</a></li>
+      <li><a href="#services" class="nav__link">Services</a></li>
+      <li><a href="#about" class="nav__link">About</a></li>
+      <li><a href="#form" class="nav__link">Contact</a></li>
+    </ul>
+
+    <div class="nav__actions">
+      <!-- EDIT: PHONE_NUMBER — Client phone number for click-to-call. Format: tel:+15551234567 -->
+      <a href="tel:+15551234567" class="nav__call">Call Now</a>
+
+      <!-- EDIT: NAV_CTA — Matches primary CTA button label -->
+      <a href="#form" class="nav__cta">Get Started</a>
+    </div>
+
+    <!-- Mobile hamburger toggle -->
+    <button class="nav__toggle" aria-label="Toggle navigation">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+
+  </nav>
+
+
+  <!-- ══════════════════════════════════════════
+       HERO
+       ══════════════════════════════════════════ -->
+  <section class="hero">
+
+    <!-- EDIT: HERO_BG
+         Option A (image): Remove class "hero__bg--gradient". Hero image goes in assets/hero-bg.jpg
+         Option B (gradient): Keep class "hero__bg--gradient". No image needed.
+         Delete the class you are NOT using from the div below. -->
+    <div class="hero__bg hero__bg--gradient"></div>
+
+    <div class="hero__content">
+
+      <!-- EDIT: EYEBROW — Short trust line above headline. E.g. "Full-Service Digital Agency" (optional, delete div if not using) -->
+      <div class="hero__eyebrow">Full-Service Growth Agency</div>
+
+      <!-- EDIT: HEADLINE — Main value proposition. Max 12 words. Use <em> tags to highlight key phrase in accent color. -->
+      <h1 class="hero__headline">We Build Systems That <em>Scale Your Business</em></h1>
+
+      <!-- EDIT: SUBHEADLINE — 1-2 sentences. Who it's for + what they get. -->
+      <p class="hero__sub">Strategy, automation, and design — all under one roof. We help ambitious businesses attract more leads and close more deals.</p>
+
+      <div class="hero__actions">
+        <!-- EDIT: CTA_PRIMARY — Primary button. Label from brief. href stays "#form" -->
+        <a href="#form" class="btn btn--primary">Book a Free Consultation</a>
+
+        <!-- EDIT: CTA_SECONDARY — Optional secondary action. Delete <a> tag entirely if not using. -->
+        <a href="#services" class="btn btn--ghost">View Our Services</a>
+      </div>
+
+      <!-- EDIT: HERO_TRUST — Trust badges / stats row below CTAs. Update numbers and labels. Delete entire div if not using. -->
+      <div class="hero__trust">
+        <div class="hero__trust-item">
+          <div class="hero__trust-number">150+</div>
+          <div class="hero__trust-label">Clients served</div>
+        </div>
+        <div class="hero__trust-item">
+          <div class="hero__trust-number">4.9</div>
+          <div class="hero__trust-label">Google rating</div>
+        </div>
+        <div class="hero__trust-item">
+          <div class="hero__trust-number">10+</div>
+          <div class="hero__trust-label">Years in business</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       SERVICES
+       ══════════════════════════════════════════ -->
+  <section class="section--surface" id="services">
+    <div class="section">
+
+      <div class="section__header">
+        <!-- EDIT: SERVICES_LABEL — Small uppercase label above section title -->
+        <p class="section__label">What We Do</p>
+
+        <!-- EDIT: SERVICES_TITLE — Section heading -->
+        <h2 class="section__title">Services Built for Growth</h2>
+
+        <!-- EDIT: SERVICES_SUB — 1 sentence supporting the section title (optional) -->
+        <p class="section__sub">End-to-end solutions designed to attract, convert, and retain your ideal customers.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- SERVICE CARD 1 -->
+        <div class="service-card reveal">
+          <!-- EDIT: SERVICE_1_ICON — SVG icon for this service -->
+          <div class="service-card__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00D4FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <!-- EDIT: SERVICE_1_TITLE — Service name -->
+          <h3 class="service-card__title">Lead Generation</h3>
+          <!-- EDIT: SERVICE_1_BODY — 2-3 sentences describing the service -->
+          <p class="service-card__body">Targeted campaigns that fill your pipeline with qualified prospects. We handle strategy, ads, and landing pages so you can focus on closing.</p>
+        </div>
+
+        <!-- SERVICE CARD 2 -->
+        <div class="service-card reveal">
+          <!-- EDIT: SERVICE_2_ICON -->
+          <div class="service-card__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00D4FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <!-- EDIT: SERVICE_2_TITLE -->
+          <h3 class="service-card__title">Web Design & Development</h3>
+          <!-- EDIT: SERVICE_2_BODY -->
+          <p class="service-card__body">High-converting websites and landing pages built for speed, clarity, and results. Mobile-first, SEO-ready, and on brand.</p>
+        </div>
+
+        <!-- SERVICE CARD 3 -->
+        <div class="service-card reveal">
+          <!-- EDIT: SERVICE_3_ICON -->
+          <div class="service-card__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00D4FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          </div>
+          <!-- EDIT: SERVICE_3_TITLE -->
+          <h3 class="service-card__title">Marketing Automation</h3>
+          <!-- EDIT: SERVICE_3_BODY -->
+          <p class="service-card__body">CRM setup, email sequences, and AI-powered follow-up that converts leads on autopilot. Never let another opportunity slip through the cracks.</p>
+        </div>
+
+        <!-- SERVICE CARD 4 -->
+        <div class="service-card reveal">
+          <!-- EDIT: SERVICE_4_ICON -->
+          <div class="service-card__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#00D4FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          </div>
+          <!-- EDIT: SERVICE_4_TITLE -->
+          <h3 class="service-card__title">Brand Strategy</h3>
+          <!-- EDIT: SERVICE_4_BODY -->
+          <p class="service-card__body">Positioning, messaging, and visual identity that makes your brand impossible to ignore. Stand out in a crowded market.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       HOW IT WORKS
+       ══════════════════════════════════════════ -->
+  <section class="section" id="process">
+
+    <div class="section__header">
+      <!-- EDIT: PROCESS_LABEL — Small uppercase label -->
+      <p class="section__label">How It Works</p>
+
+      <!-- EDIT: PROCESS_TITLE — Section heading -->
+      <h2 class="section__title">Three Steps to Growth</h2>
+
+      <!-- EDIT: PROCESS_SUB — 1 sentence (optional) -->
+      <p class="section__sub">A simple, proven process that gets results without the complexity.</p>
+    </div>
+
+    <div class="steps">
+
+      <!-- STEP 1 -->
+      <div class="step-card reveal">
+        <div class="step-card__number">01</div>
+        <!-- EDIT: STEP_1_TITLE -->
+        <h3 class="step-card__title">Discovery Call</h3>
+        <!-- EDIT: STEP_1_BODY -->
+        <p class="step-card__body">We learn your business, goals, and challenges. No pitch — just a conversation to see if we're the right fit.</p>
+      </div>
+
+      <!-- STEP 2 -->
+      <div class="step-card reveal">
+        <div class="step-card__number">02</div>
+        <!-- EDIT: STEP_2_TITLE -->
+        <h3 class="step-card__title">Custom Strategy</h3>
+        <!-- EDIT: STEP_2_BODY -->
+        <p class="step-card__body">We build a tailored growth plan with clear milestones, deliverables, and timelines. You approve before we start.</p>
+      </div>
+
+      <!-- STEP 3 -->
+      <div class="step-card reveal">
+        <div class="step-card__number">03</div>
+        <!-- EDIT: STEP_3_TITLE -->
+        <h3 class="step-card__title">Launch & Optimize</h3>
+        <!-- EDIT: STEP_3_BODY -->
+        <p class="step-card__body">We execute, measure, and refine. Monthly reports keep you in the loop while we drive continuous improvement.</p>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       TESTIMONIALS
+       ══════════════════════════════════════════ -->
+  <section class="section--surface" id="testimonials">
+    <div class="section">
+
+      <div class="section__header">
+        <!-- EDIT: TESTIMONIALS_LABEL -->
+        <p class="section__label">Client Results</p>
+
+        <!-- EDIT: TESTIMONIALS_TITLE -->
+        <h2 class="section__title">Trusted by Businesses Like Yours</h2>
+      </div>
+
+      <div class="testimonial-grid">
+
+        <!-- TESTIMONIAL 1 -->
+        <div class="testimonial-card reveal">
+          <!-- EDIT: TESTIMONIAL_1_QUOTE — Real client quote. Use their exact words. -->
+          <p class="testimonial-card__quote">"They completely transformed our online presence. Leads doubled in the first 90 days and haven't slowed down since."</p>
+          <!-- EDIT: TESTIMONIAL_1_NAME -->
+          <div class="testimonial-card__author">Sarah Mitchell</div>
+          <!-- EDIT: TESTIMONIAL_1_ROLE -->
+          <div class="testimonial-card__role">Owner, Mitchell & Co.</div>
+        </div>
+
+        <!-- TESTIMONIAL 2 -->
+        <div class="testimonial-card reveal">
+          <!-- EDIT: TESTIMONIAL_2_QUOTE -->
+          <p class="testimonial-card__quote">"Finally an agency that actually delivers. Our CRM is organized, leads are coming in automatically, and we're closing more than ever."</p>
+          <!-- EDIT: TESTIMONIAL_2_NAME -->
+          <div class="testimonial-card__author">James Rodriguez</div>
+          <!-- EDIT: TESTIMONIAL_2_ROLE -->
+          <div class="testimonial-card__role">CEO, Apex Solutions</div>
+        </div>
+
+        <!-- TESTIMONIAL 3 -->
+        <div class="testimonial-card reveal">
+          <!-- EDIT: TESTIMONIAL_3_QUOTE -->
+          <p class="testimonial-card__quote">"Professional, responsive, and results-driven. They built our website and ad system in under two weeks. Couldn't recommend them more."</p>
+          <!-- EDIT: TESTIMONIAL_3_NAME -->
+          <div class="testimonial-card__author">Lisa Tran</div>
+          <!-- EDIT: TESTIMONIAL_3_ROLE -->
+          <div class="testimonial-card__role">Director, Tran Marketing Group</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       ABOUT / TEAM
+       ══════════════════════════════════════════ -->
+  <section class="section" id="about">
+
+    <div class="about-grid">
+
+      <div class="about-grid__text">
+        <!-- EDIT: ABOUT_LABEL -->
+        <p class="section__label">About Us</p>
+
+        <!-- EDIT: ABOUT_TITLE -->
+        <h2 class="section__title">Built by Operators, Not Just Marketers</h2>
+
+        <!-- EDIT: ABOUT_BODY — 2-3 paragraphs about the company. Keep it real and specific. -->
+        <p class="section__sub">We started this agency because we saw too many businesses wasting money on marketing that looked good but didn't perform. Our team combines real business experience with deep technical expertise.</p>
+
+        <p class="section__sub" style="margin-top: 0.75rem;">Every strategy we build is designed to generate measurable ROI — not just impressions. We're in the trenches with you.</p>
+      </div>
+
+      <!-- EDIT: ABOUT_IMAGE — Replace placeholder with team photo. Use assets/team.jpg -->
+      <div class="about-grid__image">
+        <img src="assets/team.jpg" alt="Our Team" onerror="this.style.display='none';this.parentElement.textContent='[ Team Photo Placeholder ]'">
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       FAQ
+       ══════════════════════════════════════════ -->
+  <section class="section--surface" id="faq">
+    <div class="section">
+
+      <div class="section__header">
+        <!-- EDIT: FAQ_LABEL -->
+        <p class="section__label">FAQ</p>
+
+        <!-- EDIT: FAQ_TITLE -->
+        <h2 class="section__title">Common Questions</h2>
+      </div>
+
+      <div class="faq-list">
+
+        <!-- FAQ 1 -->
+        <div class="faq-item">
+          <!-- EDIT: FAQ_1_QUESTION -->
+          <button class="faq-item__question" aria-expanded="false">
+            How long does it take to see results?
+            <svg class="faq-item__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </button>
+          <!-- EDIT: FAQ_1_ANSWER -->
+          <div class="faq-item__answer">
+            <p>Most clients see measurable traction within the first 30 days. Full campaign maturity typically happens around 60-90 days depending on the scope.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="faq-item">
+          <!-- EDIT: FAQ_2_QUESTION -->
+          <button class="faq-item__question" aria-expanded="false">
+            What industries do you work with?
+            <svg class="faq-item__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </button>
+          <!-- EDIT: FAQ_2_ANSWER -->
+          <div class="faq-item__answer">
+            <p>We specialize in service-based businesses — home services, healthcare, legal, real estate, and B2B. If you rely on lead generation, we can help.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="faq-item">
+          <!-- EDIT: FAQ_3_QUESTION -->
+          <button class="faq-item__question" aria-expanded="false">
+            Do you lock clients into long contracts?
+            <svg class="faq-item__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </button>
+          <!-- EDIT: FAQ_3_ANSWER -->
+          <div class="faq-item__answer">
+            <p>No. We offer month-to-month agreements after an initial 90-day onboarding period. We earn your business every month.</p>
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="faq-item">
+          <!-- EDIT: FAQ_4_QUESTION -->
+          <button class="faq-item__question" aria-expanded="false">
+            What's included in the free consultation?
+            <svg class="faq-item__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          </button>
+          <!-- EDIT: FAQ_4_ANSWER -->
+          <div class="faq-item__answer">
+            <p>A 30-minute discovery call where we review your current marketing, identify gaps, and outline a high-level strategy. No obligation, no pressure.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       GHL FORM
+       ══════════════════════════════════════════ -->
+  <section class="form-section" id="form">
+
+    <!-- EDIT: FORM_HEADLINE — 1 line above the form. Usually a final CTA hook. -->
+    <h2 class="section__title">Ready to Grow Your Business?</h2>
+
+    <!-- EDIT: FORM_SUBLINE — 1 sentence below headline. Reduce friction. -->
+    <p class="section__sub">Book a free consultation. No commitment — just a conversation about what's possible.</p>
+
+    <div class="form-embed-wrapper">
+      <!-- EDIT: GHL_FORM_EMBED
+           Delete the placeholder div below and paste the full GHL embed code here.
+           GHL form should be set to transparent background so the card wrapper shows through. -->
+      <div style="padding: 3rem 1rem; color: #999; font-size: 0.9rem; text-align:center; border: 2px dashed #ddd; border-radius: 8px;">
+        [ GHL FORM EMBED — PASTE CODE HERE ]
+      </div>
+
+      <!-- EDIT: GHLVOICE_WEBHOOK — Optional (Tier 3). GHL Voice AI webhook URL.
+           If provided, this hidden input passes the webhook URL on form submit so
+           the voice agent can be triggered after lead capture. Leave blank if not using. -->
+      <input type="hidden" name="ghlvoice_webhook" value="">
+    </div>
+
+  </section>
+
+
+  <!-- ══════════════════════════════════════════
+       FOOTER
+       ══════════════════════════════════════════ -->
+  <footer class="footer">
+
+    <div class="footer__inner">
+
+      <div class="footer__col">
+        <!-- EDIT: FOOTER_BRAND — Brand name as it should appear in footer -->
+        <p class="footer__brand-name">Agency Name</p>
+
+        <!-- EDIT: FOOTER_TAGLINE — Optional 1-sentence brand line -->
+        <p class="footer__tagline">Growth systems for ambitious businesses.</p>
+
+        <!-- EDIT: FOOTER_SOCIALS — Update href values. Delete any icons not needed. -->
+        <div class="footer__socials">
+          <a href="#" class="footer__social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <p class="footer__heading">Navigation</p>
+        <!-- EDIT: FOOTER_NAV_LINKS — Must match nav links -->
+        <ul class="footer__links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#form">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <p class="footer__heading">Legal</p>
+        <!-- EDIT: FOOTER_LEGAL_LINKS — Update href values -->
+        <ul class="footer__links">
+          <li><a href="/privacy">Privacy Policy</a></li>
+          <li><a href="/terms">Terms of Service</a></li>
+          <!-- EDIT: FOOTER_EMAIL — Client contact email -->
+          <li><a href="mailto:hello@agency.com">hello@agency.com</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- EDIT: FOOTER_COPYRIGHT — Update year and brand name -->
+    <div class="footer__bottom">
+      <p>&copy; 2025 Agency Name. All rights reserved.</p>
+    </div>
+
+  </footer>
+
+
+  <!-- ══════════════════════════════════════════
+       MOBILE STICKY CTA BAR
+       Visible only on screens <= 768px.
+       ══════════════════════════════════════════ -->
+  <div class="mobile-sticky-cta">
+    <!-- EDIT: PHONE_NUMBER — Same tel: link as nav. Must match nav__call href. -->
+    <a href="tel:+15551234567" class="mobile-sticky-cta__btn mobile-sticky-cta__btn--call">Call Now</a>
+    <!-- EDIT: CTA_PRIMARY — Same label as primary CTA button from brief. -->
+    <a href="#form" class="mobile-sticky-cta__btn mobile-sticky-cta__btn--form">Get Started</a>
+  </div>
+
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>
